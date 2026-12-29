@@ -1,7 +1,7 @@
-SOLAR SHADER - GUIA RAPIDA
+SKYPATH SHADER - GUIA RAPIDA
 ==========================
 
-En el juego: Opciones -> Calidad/Video -> Shaders -> Solar Shader -> "Opciones".
+En el juego: Opciones -> Calidad/Video -> Shaders -> SkyPath Shader -> "Opciones".
 
 USE_DAY_OF_YEAR (0/1)
   0 = usas el slider DECLINATION a mano.
@@ -101,7 +101,3 @@ REAL_MOON_ORBIT (0/1)  -- NUEVO
   mediodia del dia 4 (solar) o a la medianoche del dia 0 (lunar).
   Tambien puedes fijar MOON_PHASE = 0.00 (solar, mediodia) o 0.50
   (lunar, medianoche); la Luna seguira avanzando antes y despues.
-
-Nota: el archivo SolarShader.txt guarda tu configuracion. Si editas los
-valores a mano, respeta los pasos indicados arriba para que el juego
-los reconozca como posiciones validas de las barras.
